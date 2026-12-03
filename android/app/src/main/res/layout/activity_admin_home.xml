@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <Button
+            android:id="@+id/btnAdminDoctors"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage doctors" />
+
+        <Button
+            android:id="@+id/btnAdminRequests"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Organ requests" />
+
+        <Button
+            android:id="@+id/btnAdminDonations"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Donations" />
+
+        <Button
+            android:id="@+id/btnAdminUsers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Users" />
+
+        <Button
+            android:id="@+id/btnAdminChats"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chats with users" />
+
+        <Button
+            android:id="@+id/btnAdminLogout"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/action_logout" />
+    </LinearLayout>
+</ScrollView>
