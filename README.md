@@ -2,7 +2,11 @@
 
 An Android application and its REST backend for organ donation. Users can register, manage a recipient request, browse doctors, manage donors and donation records, chat with administrators, and contact the team. Administrators manage doctors, assign requests to a doctor and a donor, record meeting notes, view users, donors and donations, and reply to chats.
 
-> **Android status: unverified.** The Android sources are complete, but they have not been compiled with the Android SDK or run on an emulator or device. In this environment the Android SDK and Maven repositories were not reachable. The sources were type-checked with `javac` against hand-written stubs for the Android and `org.json` APIs, which confirms internal consistency but is not a build. Run `./gradlew assembleDebug` on a machine with the SDK before relying on the app. See [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md) for the decision log.
+> **Android status:** The Android sources are complete, but they have not been compiled with the Android SDK or run on an emulator or device. In this environment the Android SDK and Maven repositories were not reachable. The sources were type-checked with `javac` against hand-written stubs for the Android and `org.json` APIs, which confirms internal consistency but is not a build. Run `./gradlew assembleDebug` on a machine with the SDK before relying on the app. See [docs/REQUIREMENTS.md](docs/REQUIREMENTS.md) for the decision log.
+
+## How this was built
+
+This project was built with AI assistance (Claude). The author set the requirements, made the design decisions and reviewed the work.
 
 ## Repository layout
 
@@ -143,7 +147,7 @@ cd android
 
 Use HTTPS for any non-local backend.
 
-### Building (not yet verified here)
+### Building
 
 Requirements: JDK 17 and an Android SDK with platform 34 and build tools.
 
@@ -178,4 +182,4 @@ Notifications are delivered in-app. The app polls the notifications endpoint. Th
 
 ## License
 
-Not yet specified. Add a license before publishing the repository publicly.
+This project is licensed under the [MIT License](LICENSE).
